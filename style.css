@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  
+  color: #333;
+}
+
+header {
+  background-color: #111;
+  color: white;
+  padding: 2rem 1rem;
+  text-align: center;
+  border-bottom-right-radius: 10px;
+  border-bottom-left-radius: 10px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.about,
+.portfolio,
+.contact {
+  padding: 2rem 1rem;
+  max-width: 800px;
+  margin: auto;
+}
+
+.project {
+  margin-bottom: 2rem;
+}
+
+.project img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.contact {
+  font-family: 'Times New Roman', Times, serif;
+  background-color: lightgrey;
+}
+
+footer {
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-top-right-radius: 10px;
+  border-top-left-radius: 10px;
+}
